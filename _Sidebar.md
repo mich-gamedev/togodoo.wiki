@@ -5,3 +5,4 @@
       * [Setting up project](https://github.com/mich-gamedev/togodoo/wiki/Creating-mods#setting-up-project)
       * [Uploading mod](https://github.com/mich-gamedev/togodoo/wiki/Creating-mods#uploading-mods)
     * [File Architecture](https://github.com/mich-gamedev/togodoo/wiki/File-architecture)
+    * [Block Metadata](https://github.com/mich-gamedev/togodoo/wiki/Block-Metadata)
