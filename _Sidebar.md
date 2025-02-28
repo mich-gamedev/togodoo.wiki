@@ -1,2 +1,6 @@
 * [Home](https://github.com/mich-gamedev/togodoo/wiki)
   * [Mods](https://github.com/mich-gamedev/togodoo/wiki/Mods)
+    * [Creating Mods](https://github.com/mich-gamedev/togodoo/wiki/Creating-mods)
+      * [Prerequisites](https://github.com/mich-gamedev/togodoo/wiki/Creating-mods#prerequisites)
+      * [Setting up project](https://github.com/mich-gamedev/togodoo/wiki/Creating-mods#setting-up-project)
+      * [Uploading mod](https://github.com/mich-gamedev/togodoo/wiki/Creating-mods#uploading-mods)
