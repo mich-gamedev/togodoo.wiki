@@ -1,6 +1,6 @@
 This page goes over the file system for modders to use. Any mods will automatically grabbed from their corresponding directory, so all you have to do is add them to the right ones.
 
-By default, names are formatted in `snake_case`
+By default, names are formatted in `snake_case` to follow [godot's naming conventions](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html#naming-conventions)
 ```
 res://
 ├─ assets/                    generic, reusable assets
