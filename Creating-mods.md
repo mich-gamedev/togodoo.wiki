@@ -1,5 +1,5 @@
 ## Prerequisites
-* [Godot v4.3-stable](https://godotengine.org/download/archive/4.3-stable/)
+* [Godot v4.4.1-stable](https://github.com/godotengine/godot/releases/tag/4.4.1-stable)
 * A way to clone project (Github Desktop, git bash, github cli, downloading zip from repo)
 
 ## Setting up project
