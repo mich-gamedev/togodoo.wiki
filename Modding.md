@@ -11,5 +11,7 @@ By default, godot won't show `.togodoo` files in the FileSystem dock, so please 
 
 You'll also wanna reload (Project > Reload Current Project) after the first time importing the project, as it can cause some minor bugs in the editor if you don't
 
-<hr>
+
+***
+
 * [Setting up a mod](https://github.com/mich-gamedev/togodoo/wiki/Setting-up-a-mod)
