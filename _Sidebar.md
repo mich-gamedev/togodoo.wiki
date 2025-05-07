@@ -1,0 +1,5 @@
+* [Home](https://github.com/mich-gamedev/togodoo/wiki)
+  * [Modding](https://github.com/mich-gamedev/togodoo/wiki/Modding)
+    * [Setting up a mod](https://github.com/mich-gamedev/togodoo/wiki/Setting-up-a-mod)
+    * [Adding blocks](https://github.com/mich-gamedev/togodoo/wiki/Adding-Blocks)
+      * [Block Usage List](https://github.com/mich-gamedev/togodoo/wiki/Block-Usage-List)
