@@ -38,17 +38,17 @@ name="vanilla"
 >Currently display/changelog, display/web_icon, and links/ are not used, but may be at a later time.
 <details open>
 <summary>Setting info</summary>
-<h3>display</h3>
+<h3>Display</h3>
 <table>
  <tr><th>Property</th><th>Description</th></tr>
- <tr><td>display_name</td><td>the name shown in the mod manager, should be properly capitalized with spaces i.e. 'My Cool Mod'</td></tr>
- <tr><td>description</td><td>info about the mod's purpose and usage, does support BBCode formatting.</td></tr>
- <tr><td>version</td><td>shown beside the name in the mod manager, mostly arbitrary. standard is <a href=https://semver.org/>semantic versioning</a></td></tr>
- <tr><td>author</td><td>your name :]</td></tr>
- <tr><td>icon</td><td>a path to your icon</td></tr>
+ <tr><td>display_name</td><td>The name shown in the mod manager, should be properly capitalized with spaces i.e. 'My Cool Mod'</td></tr>
+ <tr><td>description</td><td>Info about the mod's purpose and usage, does support BBCode formatting.</td></tr>
+ <tr><td>version</td><td>Shown beside the name in the mod manager, mostly arbitrary. standard is <a href=https://semver.org/>semantic versioning</a></td></tr>
+ <tr><td>author</td><td>Your name :]</td></tr>
+ <tr><td>icon</td><td>Path to your icon</td></tr>
 </table>
-<h3>logic</h3>
+<h3>Logic</h3>
 <table>
  <tr><th>Property</th><th>Description</th></tr>
- <tr><td>name</td><td>name used by app when managing settings, should be the exact same as the folder name & will be used in Settings functions
+ <tr><td>name</td><td>The name used by app when managing settings, should be the exact same as the folder name & will be used in Settings functions
 </details>
