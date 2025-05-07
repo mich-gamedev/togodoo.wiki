@@ -1,6 +1,15 @@
 ## Setup
 You'll generally want a folder outside of the project to store all your mod files, this will make more sense later
 
+## File System
+a mod's file system generally looks like this;
+```
+mod_name/
+├─ info.cfg
+└─ index.pck
+```
+info.cfg is all the mod's metadata, see Mod info below.
+index.pck will be created later, and it holds all your project files from godot
 ## Mod info
 If you look in `res://vanilla/`, you'll see an `info.cfg`, which looks like this;
 ```INI
@@ -25,7 +34,9 @@ custom_tooltip=[]
 name="vanilla"
 
 ```
-Currently display/changelog, display/web_icon, and links/ are not used, but may be at a later time.
+this is what you should also format your mod's `info.cfg` as in it's folder, each property is explained below.
+> [!IMPORTANT]
+>Currently display/changelog, display/web_icon, and links/ are not used, but may be at a later time.
 <details open>
 <summary>Setting info</summary>
 <h3>display</h3>
