@@ -35,7 +35,6 @@ custom_tooltip=[]
 name="vanilla"
 
 ```
-this is what you should also format your mod's `info.cfg` as in it's folder, each property is explained below.
 > [!IMPORTANT]
 >Currently display/changelog, display/web_icon, and links/ are not used, but may be at a later time.
 <details open>
