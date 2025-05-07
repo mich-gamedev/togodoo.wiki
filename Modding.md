@@ -14,5 +14,5 @@ You'll also wanna reload (Project > Reload Current Project) after the first time
 
 ***
 
-* [Setting up a mod](https://github.com/mich-gamedev/togodoo/wiki/Setting-up-a-mod)
-* [Adding blocks](https://github.com/mich-gamedev/togodoo/wiki/Adding-Blocks)
+1. [Setting up a mod](https://github.com/mich-gamedev/togodoo/wiki/Setting-up-a-mod)
+2. [Adding blocks](https://github.com/mich-gamedev/togodoo/wiki/Adding-Blocks)
