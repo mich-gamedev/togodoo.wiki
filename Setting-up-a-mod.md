@@ -11,7 +11,8 @@ mod_name/
 info.cfg is all the mod's metadata, see Mod info below.
 index.pck will be created later, and it holds all your project files from godot
 ## Mod info
-If you look in `res://vanilla/`, you'll see an `info.cfg`, which looks like this;
+If you look in `res://vanilla/`, you'll see an `info.cfg`. these files hold all the metadata for a mod, letting togodoo display it in-app nicely.
+#### info.cfg 
 ```INI
 [display]
 display_name="Vanilla"
