@@ -60,3 +60,6 @@ the properties, hints, and usage sections are all used to define your own custom
 by default, properties will not be displayed in the app, since you need to define how they will behave with usage tags.
 * for a boolean checkbox for example, you'd do `my_property = "property_bool"`
 * for a string, you'd do `my_property = "property_string"`
+see [Usage tags list](https://github.com/mich-gamedev/togodoo/wiki/Block-Metadata-List) for a list of all usage tags.
+> [!NOTE]
+> for `property_*` tags, only the first one found is applied.
