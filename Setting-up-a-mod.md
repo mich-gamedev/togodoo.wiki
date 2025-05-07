@@ -1,15 +1,14 @@
-## Setup
-You'll generally want a folder outside of the project to store all your mod files, this will make more sense later
-
 ## File System
-a mod's file system generally looks like this;
+A mod's file system generally looks like this;
 ```
 mod_name/
 ├─ info.cfg
 └─ index.pck
 ```
-info.cfg is all the mod's metadata, see Mod info below.
-index.pck will be created later, and it holds all your project files from godot
+> [!NOTE]
+> This folder should be outside the godot project.
+* info.cfg is all the mod's metadata, see Mod info below.
+* index.pck will be created later, and it holds all your project files from godot
 ## Mod info
 If you look in `res://vanilla/`, you'll see an `info.cfg`. these files hold all the metadata for a mod, letting togodoo display it in-app nicely.
 #### info.cfg 
@@ -40,14 +39,16 @@ name="vanilla"
 <details open>
 <summary>Setting info</summary>
 <h3>display</h3>
-<pre>
-display_name : the name shown in the mod manager, should be properly capitalized with spaces i.e. `My Cool Mod`
-description  : info about the mod's purpose and usage, does support BBCode formatting.
-version      : shown beside the name in the mod manager, mostly arbitrary.
-author       : your name :]
-icon         : a path to your icon
-</pre>
+<table>
+ <tr><th>Property</th><th>Description</th></tr>
+ <tr><td>display_name</td><td>the name shown in the mod manager, should be properly capitalized with spaces i.e. 'My Cool Mod'</td></tr>
+ <tr><td>description</td><td>info about the mod's purpose and usage, does support BBCode formatting.</td></tr>
+ <tr><td>version</td><td>shown beside the name in the mod manager, mostly arbitrary. standard is <a href=https://semver.org/>semantic versioning</a></td></tr>
+ <tr><td>author</td><td>your name :]</td></tr>
+ <tr><td>icon</td><td>a path to your icon</td></tr>
+</table>
 <h3>logic</h3>
-<pre>
-name         : the name your mod will be given inside the Settings class.
+<table>
+ <tr><th>Property</th><th>Description</th></tr>
+ <tr><td>name</td><td>name used by app when managing settings, should be the exact same as the folder name & will be used in Settings functions
 </details>
