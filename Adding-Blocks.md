@@ -51,6 +51,8 @@ can_have_children : whether or not the block can have children added to it
 <hr>
 </details>
 
+it can help alot to look at the [existing blocks from the project](https://github.com/mich-gamedev/togodoo/tree/master/blocks) as a reference
+
 ### properties
 the properties, hints, and usage sections are all used to define your own custom properties
 * inside `[properties]`, you should list every property the block may have (in snake_case) and it's default value as the value
