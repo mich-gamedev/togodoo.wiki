@@ -1,4 +1,4 @@
-Togodoo is designed with the intent of being as moddable as possible, if you know a bit of godot, it should be relatively simple!
+Togodoo is designed with the intent of being as moddable as possible. if you know a bit of godot, it should be relatively simple!
 
 ## Prerequisites
 
