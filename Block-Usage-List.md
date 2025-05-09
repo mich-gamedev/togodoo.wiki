@@ -16,4 +16,14 @@
 </table>
 
 ## File filters
-formatted like `*.extension;TITLE & *.other_extension/*.alt_extenstion;OTHER_TITLE`, i.e. Image uses `*.png;PNG & *.jpg/*.jpeg;JPEG & *.svg;SVG`
+Formatted like `*.extension;TITLE & *.other_extension/*.alt_extenstion;OTHER_TITLE`, i.e. Image uses `*.png;PNG & *.jpg/*.jpeg;JPEG & *.svg;SVG`
+
+## Buttons
+When using `property_button` properties, they will be true if they were pressed, otherwise false. This can be used to check if the button was pressed in your `_update_block()` function, i.e.;
+```GDScript
+@onready var block: Block = %Block
+
+func _update_block() -> void:
+    if block.get_arg("my_button_property"): # if this argument is true, the button was pressed for this call
+        print("Pressed!!!")
+```
